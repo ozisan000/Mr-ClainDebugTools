@@ -1,4 +1,18 @@
 {
-  "name": "Clain.MyDebugTools.Runtime.Debugging.Unity",
-   "includePlatforms": []
+    "name": "Clain.MyDebugTools.Runtime.Debugging.Unity",
+    "rootNamespace": "",
+    "references": [
+        "Unity.TextMeshPro",
+        "NaughtyAttributes.Core",
+        "NaughtyAttributes.Editor"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
 }
