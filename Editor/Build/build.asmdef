@@ -1,0 +1,4 @@
+{
+  "name": "Clain.MyDebugTools.Editor.Build",
+  "includePlatforms": ["Editor"]
+}

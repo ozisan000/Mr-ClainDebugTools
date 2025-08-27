@@ -1,0 +1,10 @@
+{
+    "name": "com.clain.mr.claindebugtools",
+    "version": "0.1.0",
+    "displayName": "ClainDebugTools",
+    "description": "A collection of handy scripts you'll use often.",
+    "unity": "2022.3",
+    "author": {
+        "name": "Clain"
+    }
+}
